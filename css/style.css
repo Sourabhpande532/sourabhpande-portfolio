@@ -1,8 +1,4 @@
 :root {
-  /* ==========================================================================
-     Deep Dark Slate & Clean Teal/Cyan Palette (Inspired by brittanychiang.com)
-     ========================================================================== */
-  /* Canvas & Background Surfaces (Deep Dark Slate Navy) */
   --bg-canvas: #0a192f;
   --bg-surface: #112240;
   --bg-surface-elevated: #172a45;
@@ -96,7 +92,7 @@ body::before {
 }
 
 /* ==========================================================================
-   Section Headers (Clean, Left-Aligned, Grounded)
+   Section Headers 
    ========================================================================== */
 
 .section-header {
@@ -301,7 +297,7 @@ body::before {
 }
 
 /* ==========================================================================
-   Connect / Contact Section (Clean Card Grid)
+   Connect / Contact Section
    ========================================================================== */
 
 .connect-section {

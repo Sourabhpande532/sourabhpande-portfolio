@@ -23,6 +23,6 @@ Welcome to my portfolio website repository! This repository contains the source 
 
 ## LIVE DEMO
 
-[LIVE]()
+[LIVE](https://sourabhpande-portfolio.netlify.app/)
 
 ---
