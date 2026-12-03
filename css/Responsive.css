@@ -1,0 +1,48 @@
+/**
+ * Responsive.css - Global Accessibility & Responsive Polish
+ */
+
+/* Accessibility focus styles for keyboard navigation */
+:focus-visible {
+  outline: 2px solid var(--accent-primary);
+  outline-offset: 3px;
+}
+
+/* Custom selection highlight */
+::selection {
+  background: rgba(100, 255, 218, 0.22);
+  color: var(--accent-primary);
+}
+
+/* Global image safety */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Container safety against horizontal scroll on small devices without breaking sticky positioning */
+html, body {
+  overflow-x: clip;
+  width: 100%;
+}
+
+@media (max-width: 480px) {
+  .App {
+    padding: 1.25rem 1rem 3.5rem;
+  }
+}
+
+/* Respect user reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

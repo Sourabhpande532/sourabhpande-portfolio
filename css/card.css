@@ -1,0 +1,242 @@
+/* ==========================================================================
+   Projects Section - Clean 3-in-a-Row Project Cards
+   ========================================================================== */
+
+.projects-section {
+  padding: 4.25rem 0 2rem;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+/* ==========================================================================
+   Project Card
+   ========================================================================== */
+
+.project-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  transition: transform 0.25s ease, border-color 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease;
+  box-shadow: var(--card-base-shadow);
+  position: relative;
+}
+
+.project-card:hover {
+  transform: translateY(-4px);
+  background: var(--bg-surface-elevated);
+  border-color: var(--accent-border);
+  box-shadow: var(--card-hover-shadow);
+}
+
+/* ==========================================================================
+   Project Header (Hidden for clean top-image card layout)
+   ========================================================================== */
+
+.project-card-header {
+  display: none;
+}
+
+/* ==========================================================================
+   Project Image Preview
+   ========================================================================== */
+
+.project-image-wrapper {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 8;
+  background: #071120;
+  overflow: hidden;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.project-image-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+  transition: transform 0.35s ease;
+}
+
+.project-card:hover .project-image-wrapper img {
+  transform: scale(1.03);
+}
+
+/* ==========================================================================
+   Project Body
+   ========================================================================== */
+
+.project-body {
+  padding: 1.35rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.project-title {
+  font-size: 1.12rem;
+  font-weight: 700;
+  color: var(--text-heading);
+  margin-bottom: 0.55rem;
+  letter-spacing: -0.2px;
+  line-height: 1.35;
+  transition: color 0.22s ease;
+}
+
+.project-card:hover .project-title {
+  color: var(--accent-primary);
+}
+
+.project-desc {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  line-height: 1.6;
+  margin-bottom: 1.15rem;
+  flex-grow: 1;
+}
+
+/* ==========================================================================
+   Tech Stack Badges (Translucent Teal Pills)
+   ========================================================================== */
+
+.project-tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: 1.25rem;
+}
+
+.project-tech span {
+  background: rgba(100, 255, 218, 0.10);
+  color: var(--accent-primary);
+  padding: 0.22rem 0.65rem;
+  border-radius: 9999px;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  border: 1px solid rgba(100, 255, 218, 0.22);
+  letter-spacing: 0.1px;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.project-card:hover .project-tech span {
+  background: rgba(100, 255, 218, 0.16);
+  border-color: rgba(100, 255, 218, 0.38);
+  color: var(--accent-primary);
+}
+
+/* ==========================================================================
+   Action Links
+   ========================================================================== */
+
+.project-links {
+  display: flex;
+  gap: 0.65rem;
+  margin-top: auto;
+}
+
+.project-btn {
+  flex: 1;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.45rem;
+  text-decoration: none;
+  padding: 0.6rem 0.85rem;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  font-family: var(--font-sans);
+  transition: all 0.22s ease;
+  cursor: pointer;
+  min-height: 40px;
+  white-space: nowrap;
+}
+
+.project-btn.primary {
+  background: rgba(100, 255, 218, 0.12);
+  color: var(--accent-primary);
+  border: 1px solid rgba(100, 255, 218, 0.55);
+  box-shadow: inset 0 1px 0 0 rgba(100, 255, 218, 0.22);
+}
+
+.project-btn.primary:hover {
+  background: rgba(100, 255, 218, 0.22);
+  border-color: var(--accent-primary);
+  color: var(--text-heading);
+  box-shadow: inset 0 1px 0 0 rgba(100, 255, 218, 0.4), 0 0 18px rgba(100, 255, 218, 0.28);
+}
+
+.project-btn.secondary {
+  background: rgba(23, 42, 69, 0.75);
+  color: var(--text-primary);
+  border: 1px solid var(--border-medium);
+}
+
+.project-btn.secondary:hover {
+  background: var(--bg-surface-active);
+  border-color: var(--accent-border);
+  color: var(--accent-primary);
+  box-shadow: inset 0 1px 0 0 rgba(100, 255, 218, 0.2), 0 0 14px rgba(100, 255, 218, 0.14);
+}
+
+/* ==========================================================================
+   Responsive Breakpoints
+   ========================================================================== */
+
+@media (max-width: 1024px) {
+  .projects-section {
+    padding: 3.25rem 0 1.75rem;
+  }
+
+  .projects-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.35rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .projects-section {
+    padding: 2.5rem 0 1.25rem;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+    max-width: 100%;
+    gap: 1.25rem;
+  }
+
+  .project-body {
+    padding: 1.2rem 1.1rem;
+  }
+
+  .project-title {
+    font-size: 1.1rem;
+  }
+
+  .project-desc {
+    font-size: 0.88rem;
+  }
+}
+
+@media (max-width: 340px) {
+  .project-links {
+    flex-direction: column;
+    gap: 0.55rem;
+  }
+
+  .project-btn {
+    width: 100%;
+    padding: 0.68rem 1rem;
+  }
+}
