@@ -1,28 +1,50 @@
+# Sourabh Pande — Developer Portfolio
 
-> # Portfolio Website 🌐
+Personal portfolio website showcasing my full-stack (MERN) and Agentic AI projects, technical skills, Hashnode articles, and contact links.
 
-Welcome to my portfolio website repository! This repository contains the source code for my personal portfolio website, where I showcase my work and skills in the field of web development and design.
-
-## Features ✨
-
-- **About Section**: Introduces visitors to my portfolio, providing a concise overview of my engineering background and core areas of expertise.
-- **Projects Section**: Showcases a curated selection of full-stack and AI-powered projects, complete with descriptions, screenshots, tech stacks, live demos, and GitHub repositories.
-- **Skills Section**: Categorized overview of my frontend, backend, database, and AI/developer tooling proficiencies.
-- **Blogs Section**: Features technical articles on web development, CI/CD automation, and core JavaScript concepts published on Hashnode to share knowledge with the developer community.
-- **Connect Section**: Offers a direct way for recruiters and collaborators to get in touch through email and professional profiles.
-
-## Technologies Used 💻
-
-- Semantic HTML5
-- Modern Vanilla CSS3
-- Vanilla JavaScript
-- Git
-- Netlify
+**Live Demo:** [sourabhpande-portfolio.netlify.app](https://sourabhpande-portfolio.netlify.app/)
 
 ---
 
-## LIVE DEMO
+## Sections
 
-[LIVE](https://sourabhpande-portfolio.netlify.app/)
+- **About:** Role summary, core engineering focus (MERN stack, Python, PostgreSQL, RAG, Agentic AI), and direct Resume / Contact actions.
+- **Featured Projects:** Six full-stack and AI projects ordered newest first (`TalentHub`, `AstraAIs`, `Imgixy`, `ChatFlow`, `CollabCore`, `AvoCart`) with previews, tech stacks, live demos, and source links.
+- **Technical Skills:** Grouped across Frontend Engineering, Backend & Databases, and Tools & AI Architecture.
+- **Articles & Publications:** Featured Hashnode technical articles on CI/CD, JavaScript closures, and the event loop.
+- **Connect:** Direct links to Email, LinkedIn, GitHub, Hashnode, and LeetCode.
 
----
+## Tech Stack
+
+- **Markup & Styling:** Semantic HTML5, Vanilla CSS3 (CSS custom properties, Flexbox, Grid, responsive breakpoints)
+- **Interactivity:** Vanilla JavaScript (mobile navigation drawer, sticky navbar scroll spy, back-to-top button)
+- **Typography & Icons:** Plus Jakarta Sans, JetBrains Mono, Font Awesome 6
+- **Hosting:** Netlify
+
+## Project Structure
+
+```text
+├── index.html          # Main markup and interactive navigation script
+├── css/
+│   ├── style.css       # Design tokens, base layout, hero, and connect section
+│   ├── navbar.css      # Sticky navigation bar and mobile hamburger menu
+│   ├── card.css        # Project card grid and responsive card alignment
+│   ├── skills.css      # Categorized skills layout
+│   ├── blog.css        # Articles grid and card styles
+│   └── Responsive.css  # Accessibility focus states and reduced-motion rules
+├── assets/             # Project thumbnails and SVG skill icons
+└── Images/             # Preview images, blog covers, and favicon
+```
+
+## Run Locally
+
+```bash
+git clone https://github.com/Sourabhpande532/sourabhpande.portfolio.git
+cd sourabhpande.portfolio
+```
+
+Open `index.html` directly in your browser or serve the folder with any static server (e.g. `npx serve .` or VS Code Live Server).
+
+## Connect
+
+[Email](https://mail.google.com/mail/u/0/?tf=cm&to=sourabhpande43@gmail.com&fs=1) · [LinkedIn](https://www.linkedin.com/in/sourabh-pande-412170224) · [GitHub](https://github.com/Sourabhpande532) · [Hashnode](https://hashnode.com/@saurabhpande) · [LeetCode](https://leetcode.com/u/sourabhpande532/)
