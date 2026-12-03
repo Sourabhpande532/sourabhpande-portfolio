@@ -120,7 +120,7 @@ body::before {
 .section-subtitle {
   font-size: 1rem;
   color: var(--text-secondary);
-  max-width: 40rem;
+  max-width: 100%;
   margin: 0;
   line-height: 1.6;
 }
@@ -505,6 +505,10 @@ body::before {
 @media (max-width: 560px) {
   .section-header {
     margin: 0 0 1.65rem;
+  }
+
+  .section-subtitle {
+    font-size: 0.9rem;
   }
 
   .connect-section {
